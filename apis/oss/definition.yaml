@@ -49,7 +49,7 @@ spec:
                           - Observe
                           - Update
                           - Delete
-                      default: ["*"]                      
+                      default: ["*"]
                   required:
                     - id
               required:
