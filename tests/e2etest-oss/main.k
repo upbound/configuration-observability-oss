@@ -85,14 +85,14 @@ _items = [
                     apiVersion: "pkg.crossplane.io/v1"
                     kind: "Configuration"
                     metadata.name: "configuration-aws-eks"
-                    spec.package: "xpkg.upbound.io/upbound/configuration-aws-eks:v2.0.0"
+                    spec.package: "xpkg.upbound.io/upbound/configuration-aws-eks:v2.3.0"
                 }
                 # Provider manifest workaround for rbac readiness
                 {
                     apiVersion: "pkg.crossplane.io/v1"
                     kind: "Provider"
                     metadata.name: "upbound-provider-family-aws"
-                    spec.package: "xpkg.upbound.io/upbound/provider-family-aws:v2.3.0"
+                    spec.package: "xpkg.upbound.io/upbound/provider-family-aws:v2.10.0"
                 }
             ]
             extraResources: [
